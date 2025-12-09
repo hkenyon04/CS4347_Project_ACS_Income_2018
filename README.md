@@ -19,8 +19,8 @@ This project implements and compares machine learning models for binary income c
 
 | Model | AUC | Precision | Recall | F1 Score |
 |-------|-----|-----------|--------|----------|
-| Logistic Regression (Baseline) | 0.8XX | 0.XX | 0.XX | 0.XX |
-| LightGBM (Optimized) | 0.8XX | 0.XX | 0.XX | 0.XX |
+| Logistic Regression (Baseline) | 0.8747 | 0.7056 | 0.8104 | 0.7385 |
+| LightGBM (Optimized) | 0.9018 | 0.7056 | 0.8382 | 0.7662 |
 
 - Exceeds 0.80 AUC threshold requirement
 - Minimal performance disparity across demographic groups
