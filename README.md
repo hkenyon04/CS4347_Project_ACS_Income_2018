@@ -3,7 +3,6 @@
 A comprehensive machine learning project that predicts whether individuals earn above $50,000 annually using demographic and employment data from the 2018 American Community Survey (ACS).
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Project Overview
 
@@ -57,7 +56,7 @@ This project implements and compares machine learning models for binary income c
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/hunterkenyon/acs-income-classification.git
+git clone https://github.com/hkenyon04/CS4347_Project_ACS_Income_2018.git
 cd [destination_folder]
 ```
 2. **Extract desired files**
